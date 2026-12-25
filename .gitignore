@@ -1,2 +1,7 @@
 .DS_Store
 documentation/Inkling 2 Mini Model Card - Thinking Machines Lab.pdf
+reasoning-from-scratch/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
